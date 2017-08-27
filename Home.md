@@ -23,4 +23,4 @@ A plugin that helps generate pojo from data provided in excel sheet, to get star
 Where excel.xlsx is the name of the excel file containing the data.
 
 The data required and the order in which the data must be present is as shown below.
-![Screenshot](https://image.ibb.co/kUhEe5/Excel_Plugin.png)
+![Screenshot](https://drive.google.com/file/d/0B4GXLivB7EX0U2lEeHBTclM1ck0/view)
