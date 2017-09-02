@@ -25,7 +25,7 @@ Where _**excel.xlsx**_ is the name of the excel file containing the data.
 
 The data required and the order in which the data must be present is as shown :
  
-![Screenshot](https://lh3.googleusercontent.com/YUBz__qAZ7BSMNv0vWSkonlaLjLLCR9UCZvX5zypFRyJ7n12InEuxkNG_-NytI2JQ-1OEhvWRBnMUWo=w1301-h639)
+![Screenshot](https://github.com/pkoli/Selenium-Chrome-Automation/blob/master/src/main/resources/Excel-Plugin.png)
 
 The first column contains the class name, the second one contains the variable name and the third one contains the data type.
 
