@@ -1,7 +1,7 @@
 # Example
 Given you have filled data in the excel sheet as shown below:
 
-![Screenshot]()
+![Screenshot](https://github.com/pkoli/Selenium-Chrome-Automation/blob/master/src/main/resources/Excel-Plugin2.png)
 
 The generated classes would be 
 
